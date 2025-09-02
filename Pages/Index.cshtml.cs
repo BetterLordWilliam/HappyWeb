@@ -6,8 +6,8 @@ namespace Happy_Web.Pages;
 public class IndexModel : PageModel
 {
     private readonly ILogger<IndexModel> _logger;
-    public string[] Things { get; set; }
-    public string EpicThing { get; set; }
+    public string[]? Things { get; set; }
+    public string? EpicThing { get; set; }
 
     public IndexModel(ILogger<IndexModel> logger)
     {

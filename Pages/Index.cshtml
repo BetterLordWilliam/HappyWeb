@@ -2,7 +2,6 @@
 @model IndexModel
 @{
     ViewData["Title"] = "Home page";
-    string[] Things = [ "This is a string", "This is another string" ]; 
 }
 
 <div class="text-center">
@@ -12,7 +11,7 @@
     <p>This is an update to the website.</p>
     <br />
     <table>
-        @foreach (string Thing in Things) {
+        @foreach (string Thing in @Model.Things!) {
             <tr><td>@Thing</td></tr>
         }
     </table>

@@ -1,0 +1,18 @@
+﻿@page
+@model Happy_Web.Pages.Temperature.CelsiusToFahrenheitModel
+@{
+    ViewData["Title"] = "Celsius to Fahernheit";
+}
+
+<div>
+    <h1>Celsius to Fahrenheit</h1>
+    <form method="post">
+        <input name="itemp" type="number"></input>
+        <br />
+        <input type="submit" value="Submit"></input>
+        <br />
+    </form>
+    @if(ViewData["rtemp"] != null) {
+        <p>@ViewData["rtemp"]</p>
+    }
+</div>
