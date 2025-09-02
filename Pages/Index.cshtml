@@ -2,6 +2,7 @@
 @model IndexModel
 @{
     ViewData["Title"] = "Home page";
+    string[] Things = [ "This is a string", "This is another string" ]; 
 }
 
 <div class="text-center">
@@ -9,4 +10,10 @@
     <p>My name is Will Otterbein and I created the best website in the world!</p>
     <p>You are welcome, world :)</p>
     <p>This is an update to the website.</p>
+    <br />
+    <table>
+        @foreach (string Thing in Things) {
+            <tr><td>@Thing</td></tr>
+        }
+    </table>
 </div>
